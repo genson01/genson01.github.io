@@ -35,6 +35,7 @@
       <a href="#inicio" class="logo">Franco<span>.</span></a>
       <nav class="nav" aria-label="Secciones">
         <a href="#trabajos">Trabajos</a>
+        <a href="#video">Video</a>
         <a href="#como-trabajo">Cómo trabajo</a>
         <a href="#contacto">Contacto</a>
       </nav>
@@ -163,6 +164,66 @@
           </div>
         </article>
       </div>
+    </section>
+
+    <!-- ===== VIDEO (secundario: suma, no compite con las webs) ===== -->
+    <section class="video" id="video">
+      <div class="contenedor">
+        <div class="video__cabecera">
+          <div>
+            <p class="etiqueta">Además · Edición de video</p>
+            <h2>Y si tu web necesita video, también lo hago</h2>
+            <p class="video__intro">
+              Hace más de 3 años edito reels, recorridos y contenido para marcas en DaVinci Resolve Studio.
+              Sirve para la portada de tu web o para tus redes.
+            </p>
+            <ul class="video__datos">
+              <li><b>+3</b> años editando</li>
+              <li>Edición, color y sonido</li>
+              <li>Formato vertical para redes</li>
+            </ul>
+          </div>
+          <div class="video__flechas">
+            <button class="flecha js-video-ant" type="button" aria-label="Videos anteriores">←</button>
+            <button class="flecha js-video-sig" type="button" aria-label="Más videos">→</button>
+          </div>
+        </div>
+
+        <!-- Cada tarjeta abre el reel de Instagram en una ventana; data-reel = código del reel -->
+        <ul class="reels js-reels" aria-label="Videos editados">
+          <li><button class="reel" type="button" data-reel="DZi7S1ex2Um">
+            <img src="assets/images/video/base3.jpg" width="427" height="760" loading="lazy" alt="">
+            <span class="reel__texto"><small>Arquitectura</small>Base3 · House tour</span>
+          </button></li>
+          <li><button class="reel" type="button" data-reel="DNq4eSuh3QI">
+            <img src="assets/images/video/mr-smash.jpg" width="760" height="760" loading="lazy" alt="">
+            <span class="reel__texto"><small>Gastronomía</small>Mr. Smash Burgers</span>
+          </button></li>
+          <li><button class="reel" type="button" data-reel="DQ4c5_5E_X5">
+            <img src="assets/images/video/leche-y-miel.jpg" width="427" height="760" loading="lazy" alt="">
+            <span class="reel__texto"><small>Turismo</small>Cabañas Leche y Miel</span>
+          </button></li>
+          <li><button class="reel" type="button" data-reel="DIsQI8mtaf4">
+            <img src="assets/images/video/cosecha.jpg" width="340" height="604" loading="lazy" alt="">
+            <span class="reel__texto"><small>Agro</small>Cosecha en movimiento</span>
+          </button></li>
+          <li><button class="reel" type="button" data-reel="DNg1oZihCvL">
+            <img src="assets/images/video/entrevista.jpg" width="428" height="760" loading="lazy" alt="">
+            <span class="reel__texto"><small>Deporte</small>Entrevista + videoclip</span>
+          </button></li>
+          <li><button class="reel" type="button" data-reel="DPMWwHmgZG2">
+            <img src="assets/images/video/parque-del-origen.jpg" width="760" height="428" loading="lazy" alt="">
+            <span class="reel__texto"><small>Paisaje · Tandil</small>Parque del Origen</span>
+          </button></li>
+        </ul>
+        <p class="video__mas">Más trabajos en <a href="https://www.instagram.com/sendero_audiovisual/" target="_blank" rel="noopener">@sendero_audiovisual</a></p>
+      </div>
+
+      <!-- Ventana donde se reproduce el reel (se carga recién al abrirla) -->
+      <dialog class="visor js-visor" aria-label="Video">
+        <button class="visor__cerrar js-visor-cerrar" type="button" aria-label="Cerrar video">✕</button>
+        <div class="visor__marco"></div>
+      </dialog>
     </section>
 
     <!-- ===== QUÉ INCLUYE ===== -->
