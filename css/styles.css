@@ -194,3 +194,38 @@ p { margin: 0 0 1em; }
   .reel img, .reel::before { transition: none; }
 }
 .video__intro strong { color: #fff; }
+
+/* ===== Portada clara (crema + lima, sin números inventados) ===== */
+.header { background: rgba(248, 247, 243, .9); color: var(--tinta); border-bottom: 1px solid var(--borde); }
+.logo span { color: var(--acento-oscuro); }
+.nav a { opacity: .75; }
+
+.hero { background: var(--fondo); color: var(--tinta); padding: clamp(50px, 8vw, 96px) 0 clamp(50px, 7vw, 80px); border-bottom: 1px solid var(--borde); }
+.hero .etiqueta { display: inline-block; background: var(--acento); color: var(--tinta); padding: .4em 1em; border-radius: 999px; letter-spacing: .08em; }
+.hero h1 em { color: var(--tinta); background: linear-gradient(transparent 58%, var(--acento) 58%, var(--acento) 92%, transparent 92%); padding: 0 .08em; }
+.hero__texto { color: var(--tinta-suave); }
+.boton--borde { border-color: var(--tinta); color: var(--tinta); }
+.boton--borde:hover { background: rgba(15, 23, 42, .06); }
+@media (min-width: 901px) { .hero__grid { grid-template-columns: 1.4fr 1fr; } }
+
+/* Foto: arco verde salvia, como un marco de estudio */
+.perfil img { aspect-ratio: 10 / 11; object-position: center top; border-radius: 999px 999px var(--radio) var(--radio); }
+.perfil__sello { background: var(--tinta); color: #fff; }
+.perfil__punto { background: var(--acento); box-shadow: 0 0 0 3px rgba(198, 242, 78, .3); }
+
+/* Tarjetas tipo bento */
+.bento { list-style: none; padding: 0; margin-top: clamp(40px, 6vw, 64px); display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 14px; }
+.bento__item { background: var(--claro); border: 1px solid var(--borde); border-radius: var(--radio); padding: 22px 24px; display: flex; flex-direction: column; gap: 4px; }
+.bento__item strong { font-family: var(--titulos); font-size: 2rem; line-height: 1.1; white-space: nowrap; }
+.bento__item span { color: var(--tinta-suave); font-size: .92rem; line-height: 1.4; }
+.bento__item--destacado { background: #DAE6CD; border-color: #C9D9B8; }
+.bento__item--destacado strong { color: #15803D; }
+
+@media (max-width: 900px) {
+  .bento { grid-template-columns: repeat(2, 1fr); }
+  .hero__lado { max-width: 420px; }
+}
+@media (max-width: 600px) {
+  .bento__item strong { font-size: 1.6rem; }
+  .bento__item { padding: 16px 18px; }
+}
