@@ -64,6 +64,15 @@ p { margin: 0 0 1em; }
 .hero__datos strong { font-family: var(--titulos); font-size: 2rem; white-space: nowrap; color: var(--acento); line-height: 1.1; }
 .hero__datos span { color: #CBD5E1; font-size: .95rem; }
 
+/* Foto de perfil con sello "Freelancer" */
+.hero__lado { display: grid; gap: 14px; }
+.perfil { position: relative; margin: 0; }
+.perfil img { width: 100%; aspect-ratio: 5 / 4; object-fit: cover; object-position: center 30%; border-radius: var(--radio); }
+.perfil__sello { position: absolute; left: 14px; bottom: 14px; display: inline-flex; align-items: center; gap: 8px; background: var(--acento); color: var(--tinta); font-weight: 600; font-size: .85rem; padding: .45em 1em; border-radius: 999px; }
+.perfil__punto { width: 8px; height: 8px; border-radius: 50%; background: #15803D; box-shadow: 0 0 0 3px rgba(21,128,61,.25); }
+.hero__datos li { padding: 14px 20px; }
+.hero__datos strong { font-size: 1.6rem; }
+
 /* ===== Secciones ===== */
 .seccion { padding: clamp(60px, 9vw, 110px) 0; }
 .seccion--clara { background: var(--claro); }
@@ -106,7 +115,11 @@ p { margin: 0 0 1em; }
 .contacto h2 { margin-inline: auto; }
 .contacto p { color: #CBD5E1; font-size: 1.1rem; }
 .contacto .boton { margin-top: 14px; }
-.contacto__num { margin-top: 18px; font-size: .95rem !important; }
+.contacto .etiqueta { color: var(--acento); font-size: .8rem; }
+.contacto__datos { list-style: none; padding: 0; margin: 34px auto 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 40px; }
+.contacto__datos li { display: flex; flex-direction: column; gap: 2px; }
+.contacto__datos span { font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: #94A3B8; }
+.contacto__datos a { font-weight: 600; font-size: 1.05rem; text-underline-offset: 4px; }
 
 .footer { background: #0B1120; color: #94A3B8; font-size: .85rem; padding: 24px 0; text-align: center; }
 .footer p { margin: 0; }
