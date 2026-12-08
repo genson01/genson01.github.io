@@ -193,3 +193,4 @@ p { margin: 0 0 1em; }
 @media (prefers-reduced-motion: reduce) {
   .reel img, .reel::before { transition: none; }
 }
+.video__intro strong { color: #fff; }
