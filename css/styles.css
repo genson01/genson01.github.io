@@ -135,3 +135,6 @@ p { margin: 0 0 1em; }
   html { scroll-behavior: auto; }
   .boton { transition: none; }
 }
+
+/* Datos de un proyecto de muestra (no son puntajes) */
+.puntajes--etiquetas b { color: var(--tinta); }
